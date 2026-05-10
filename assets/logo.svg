@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Bubble Buddy">
+  <title>Bubble Buddy</title>
+  <circle cx="100" cy="100" r="92" fill="#375BA8"/>
+  <path d="M155 38 C 175 60, 178 90, 170 110" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" fill="none" opacity=".95"/>
+  <text x="100" y="92" text-anchor="middle" font-family="Quicksand, 'Segoe UI', sans-serif" font-weight="700" font-size="40" fill="#FFFFFF" letter-spacing="-1">bubble</text>
+  <text x="100" y="138" text-anchor="middle" font-family="Quicksand, 'Segoe UI', sans-serif" font-weight="700" font-size="40" fill="#FFFFFF" letter-spacing="-1">buddy</text>
+</svg>
